@@ -1,0 +1,18 @@
+# HEMAX_RISK — development / training / analysis / test dependencies
+# NOT installed into the Docker image. Install locally for the full pipeline:
+#   pip install -r requirements.txt -r requirements-dev.txt
+-r requirements.txt
+
+# data + training
+pandas>=2.0.0
+scikit-learn>=1.3.0
+pyarrow>=14.0.0
+
+# analysis (figures + statistical tests + baseline comparison)
+matplotlib>=3.7.0
+scipy>=1.10.0
+xgboost>=2.0.0
+
+# tests
+pytest>=8.0.0
+httpx>=0.24.0
