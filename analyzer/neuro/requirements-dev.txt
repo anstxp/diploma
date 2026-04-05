@@ -1,0 +1,18 @@
+# HEMAX NEURO — development / training / analysis / test dependencies
+# Install locally:  pip install -r requirements.txt -r requirements-dev.txt
+-r requirements.txt
+
+# data + training
+pandas>=2.0.0
+scikit-learn>=1.3.0
+pyarrow>=14.0.0
+
+# analysis (figures + statistical tests)
+matplotlib>=3.7.0
+seaborn>=0.13.0
+scipy>=1.10.0
+xgboost>=2.0.0
+
+# tests
+pytest>=8.0.0
+httpx>=0.24.0

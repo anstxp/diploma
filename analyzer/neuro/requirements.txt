@@ -1,0 +1,10 @@
+# HEMAX NEURO — runtime dependencies (what the API server imports)
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.5.0
+pyyaml>=6.0
+jinja2>=3.1.0
+
+# ML inference
+torch>=2.0.0
+numpy>=1.24.0
