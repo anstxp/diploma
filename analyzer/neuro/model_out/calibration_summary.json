@@ -1,0 +1,71 @@
+{
+  "diagnostic": [
+    {
+      "target": "depression_moderate",
+      "ece_temp": 0.26637274619263246,
+      "ece_iso": 0.012148974500168329,
+      "brier_temp": 0.17890875041484833,
+      "brier_iso": 0.08468025922775269,
+      "ece_improvement_pct": 95.43910753865842
+    },
+    {
+      "target": "depression_severe",
+      "ece_temp": 0.32117158058959405,
+      "ece_iso": 0.006349160430874404,
+      "brier_temp": 0.17744074761867523,
+      "brier_iso": 0.03495042398571968,
+      "ece_improvement_pct": 98.02312507874487
+    },
+    {
+      "target": "sleep_deficiency",
+      "ece_temp": 0.3522130338066132,
+      "ece_iso": 0.0053595517718564795,
+      "brier_temp": 0.2377006560564041,
+      "brier_iso": 0.11121521890163422,
+      "ece_improvement_pct": 98.47832099967113
+    },
+    {
+      "target": "daytime_dysfunction",
+      "ece_temp": 0.24881972677273836,
+      "ece_iso": 0.010478114150364553,
+      "brier_temp": 0.23470719158649445,
+      "brier_iso": 0.17129506170749664,
+      "ece_improvement_pct": 95.78887321906963
+    },
+    {
+      "target": "suicidal_ideation",
+      "ece_temp": 0.37013715002800057,
+      "ece_iso": 0.009432968549841754,
+      "brier_temp": 0.20322772860527039,
+      "brier_iso": 0.04132244735956192,
+      "ece_improvement_pct": 97.45149371006715
+    },
+    {
+      "target": "snore_high",
+      "ece_temp": 0.039311301741697294,
+      "ece_iso": 0.020755483779616866,
+      "brier_temp": 0.22487938404083252,
+      "brier_iso": 0.2254943698644638,
+      "ece_improvement_pct": 47.20224754704159
+    },
+    {
+      "target": "trouble_sleeping_high",
+      "ece_temp": 0.22330442445390683,
+      "ece_iso": 0.008608888475965634,
+      "brier_temp": 0.22507408261299133,
+      "brier_iso": 0.1733482927083969,
+      "ece_improvement_pct": 96.14477478580248
+    }
+  ],
+  "n_val": 7044,
+  "n_test": 7044,
+  "target_names": [
+    "depression_moderate",
+    "depression_severe",
+    "sleep_deficiency",
+    "daytime_dysfunction",
+    "suicidal_ideation",
+    "snore_high",
+    "trouble_sleeping_high"
+  ]
+}

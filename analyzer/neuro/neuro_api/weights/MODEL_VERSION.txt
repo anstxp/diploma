@@ -1,0 +1,5 @@
+v2 — promoted 2026-06-02T23:31:21.849013
+source: /mnt/user-data/work/neuro_stage/model_out/model.pt
+features: 57 (46 v1 base + 11 v2 new)
+targets: 7 (5 v1 + 2 new: snore_high, trouble_sleeping_high)
+backup of previous weights: /mnt/user-data/work/neuro_stage/neuro_api/weights.v1.20260602_233121
