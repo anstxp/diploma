@@ -1,0 +1,21 @@
+{
+  "temperature": 1.2987736463546753,
+  "isotonic": {},
+  "production_strategy": "temperature_only",
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "model_name": "late_fusion",
+  "raw_ece": 0.05931017806686118,
+  "temperature_ece": 0.060978909799062356,
+  "raw_accuracy": 0.6263157894736842,
+  "temperature_accuracy": 0.6263157894736842,
+  "n_val": 1481,
+  "n_test": 1520
+}
