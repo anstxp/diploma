@@ -1,0 +1,21 @@
+# ── OS / editor ──
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# ── артефакти ──
+*.bak
+*.backup_*
+*.orig
+
+# ── службовий скрипт історії (не комітити) ──
+make_history.py
